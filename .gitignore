@@ -1,4 +1,52 @@
-node_modules
-dist
-.netlify
-*.local
+# Dependências e builds
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+.cache/
+coverage/
+.netlify/
+
+# .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Bancos locais
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Segredos e ambiente — nunca subir
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+appsettings.Development.json
+secrets.json
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Logs e temporários
+*.log
+tmp/
+temp/
+
+# Binários compilados
+*.exe
+*.dll
+*.pdb
+*.o
+*.obj
